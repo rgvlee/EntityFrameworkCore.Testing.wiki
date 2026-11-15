@@ -1,3 +1,9 @@
+### EntityFrameworkCore 11
+
+- [Source](https://github.com/rgvlee/EntityFrameworkCore.Testing/tree/11.x)
+- [EntityFrameworkCore.Testing.Moq - NuGet](https://www.nuget.org/packages/EntityFrameworkCore.Testing.Moq/11.0.0)
+- [EntityFrameworkCore.Testing.NSubstitute - NuGet](https://www.nuget.org/packages/EntityFrameworkCore.Testing.NSubstitute/11.0.0)
+
 ### EntityFrameworkCore 10
 
 - [Source](https://github.com/rgvlee/EntityFrameworkCore.Testing/tree/10.x)
